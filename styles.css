@@ -1,0 +1,31 @@
+.kitchen {
+    background-color:red;
+    padding: 10px;
+}
+
+.kitchen-item--new {
+    color:green;
+    font-weight: bold;
+}
+
+.bedroom {
+    background-color:lavender;
+    padding: 10px;   
+}
+
+.bedroom-item--big {
+    font-size: 20px;
+}
+
+.livingroom {
+    background-color: lightblue;
+    padding: 10px;
+}
+.livingroom__televisor {
+  
+}
+
+.livingroom__televisor--plasma {
+    -color: red;
+    font-weight: bold;
+}
